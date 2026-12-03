@@ -34,32 +34,3 @@ _🎧 **My Spotify Track**_
 [![Spotify](https://img.shields.io/badge/Spotify-Listen-green)](https://open.spotify.com/track/5GUYJTQap5F3RDQiCOJhrS?si=udPxQXahThO4JXteX_IgDg)
 
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -150 300 300" width="300" height="300">
-  <rect x="-150" y="-150" width="300" height="300" fill="#0d1117"/>
-
-  <!-- kelopak berputar pelan -->
-  <g>
-    <animateTransform attributeName="transform" type="rotate"
-      from="0" to="360" dur="20s" repeatCount="indefinite"/>
-
-    <g fill="#ff4d94" fill-opacity="0.75">
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(0)"/>
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(45)"/>
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(90)"/>
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(135)"/>
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(180)"/>
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(225)"/>
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(270)"/>
-      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(315)"/>
-    </g>
-
-    <!-- kelopak berkembang kempis -->
-    <animateTransform attributeName="transform" type="scale"
-      values="1;1.12;1" dur="3s" repeatCount="indefinite" additive="sum"/>
-  </g>
-
-  <!-- tengah bunga berdenyut -->
-  <circle r="22" fill="gold">
-    <animate attributeName="r" values="20;27;20" dur="2s" repeatCount="indefinite"/>
-  </circle>
-</svg>
