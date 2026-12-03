@@ -32,3 +32,28 @@ I'm open to conversations anytime, so don't be shy to interact !!
 _🎧 **My Spotify Track**_
 
 [![Spotify](https://img.shields.io/badge/Spotify-Listen-green)](https://open.spotify.com/track/5GUYJTQap5F3RDQiCOJhrS?si=udPxQXahThO4JXteX_IgDg)
+
+
+import turtle as t
+
+t.bgcolor("black")
+t.speed(0)
+t.pensize(2)
+t.hideturtle()
+
+colors = ["red", "orange", "yellow", "pink", "magenta", "violet"]
+
+# Petals: 36 leaf shapes rotated around the center
+for i in range(36):
+    t.color(colors[i % 6])
+    t.circle(100, 60)
+    t.left(120)
+    t.circle(100, 60)
+    t.left(120)
+    t.right(10)
+
+# Center of the flower
+t.color("gold")
+t.dot(40)
+
+t.done() 
