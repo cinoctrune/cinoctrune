@@ -34,28 +34,32 @@ _🎧 **My Spotify Track**_
 [![Spotify](https://img.shields.io/badge/Spotify-Listen-green)](https://open.spotify.com/track/5GUYJTQap5F3RDQiCOJhrS?si=udPxQXahThO4JXteX_IgDg)
 
 
-```
-import turtle as t
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -150 300 300" width="300" height="300">
+  <rect x="-150" y="-150" width="300" height="300" fill="#0d1117"/>
 
-t.bgcolor("black")
-t.speed(0)
-t.pensize(2)
-t.hideturtle()
+  <!-- kelopak berputar pelan -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate"
+      from="0" to="360" dur="20s" repeatCount="indefinite"/>
 
-colors = ["red", "orange", "yellow", "pink", "magenta", "violet"]
+    <g fill="#ff4d94" fill-opacity="0.75">
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-60" rx="25" ry="60" transform="rotate(315)"/>
+    </g>
 
-# Petals: 36 leaf shapes rotated around the center
-for i in range(36):
-    t.color(colors[i % 6])
-    t.circle(100, 60)
-    t.left(120)
-    t.circle(100, 60)
-    t.left(120)
-    t.right(10)
+    <!-- kelopak berkembang kempis -->
+    <animateTransform attributeName="transform" type="scale"
+      values="1;1.12;1" dur="3s" repeatCount="indefinite" additive="sum"/>
+  </g>
 
-# Center of the flower
-t.color("gold")
-t.dot(40)
-
-t.done()
-```
+  <!-- tengah bunga berdenyut -->
+  <circle r="22" fill="gold">
+    <animate attributeName="r" values="20;27;20" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
